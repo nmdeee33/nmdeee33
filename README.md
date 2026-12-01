@@ -101,6 +101,8 @@ Saya tidak mau berhenti di satu sisi. Antarmuka saya rancang sendiri di Figma, s
 
 Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampanye Kampus Inklusif · BizConnect EU-ASEAN SCOPE-HE · AITeC VIII · Lentera x Literasi Lingkungan
 
+**Perangkat:** OBS Studio · vMix · Resolume
+
 </details>
 
 <details>
@@ -125,6 +127,7 @@ Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampa
 
 <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=flat&logo=obsstudio&logoColor=white" />
 <img src="https://img.shields.io/badge/vMix-1E293B?style=flat" />
+<img src="https://img.shields.io/badge/Resolume-7C3AED?style=flat" />
 <img src="https://img.shields.io/badge/CapCut-000000?style=flat&logo=capcut&logoColor=white" />
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white" />
 <img src="https://img.shields.io/badge/Affinity-1B72BE?style=flat&logo=affinitydesigner&logoColor=white" />
@@ -133,21 +136,16 @@ Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampa
 
 <br/>
 
-## 📈 Aktivitas
+## 📈 Dalam Angka
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nmdeee33&bg_color=0D1117&color=7DD3FC&line=0EA5E9&point=FFFFFF&area=true&area_color=0EA5E9&hide_border=true&radius=8" width="100%" />
-
-<br/>
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=nmdeee33&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&card_width=420" />
+<img src="https://img.shields.io/badge/Proyek-12-0EA5E9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Juara_1-3-F59E0B?style=for-the-badge" />
 
 <br/><br/>
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/output/github-snake-dark.svg" width="100%" />
-
-<br/>
 
 <br/>
 
