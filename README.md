@@ -2,42 +2,50 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/banner.svg" width="100%" alt="Ni Made Sulistyawati" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=%24+merancang+antarmuka+yang+nyaman+dipakai;%24+membangun+sistem+dari+front-end+sampai+ESP32;%24+menyiarkan+acara+dari+balik+kamera+utama;%24+belajar+terus+di+Politeknik+Negeri+Lampung" />
+<img src="https://readme-typing-svg.demolab.com?font=Gochi+Hand&size=26&duration=3200&pause=1000&color=2D55C8&center=true&vCenter=true&width=760&height=40&lines=merancang+antarmuka+yang+nyaman+dipakai;membangun+sistem+dari+front-end+sampai+ESP32;menyiarkan+acara+dari+balik+kamera+utama;belajar+terus+di+Politeknik+Negeri+Lampung" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/_nmdeee"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:madewati057@gmail.com"><img src="https://img.shields.io/badge/Email-0B3C7D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://img.shields.io/badge/LinkedIn-2D55C8?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/_nmdeee"><img src="https://img.shields.io/badge/Instagram-F2528B?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://madebymade.my.id"><img src="https://img.shields.io/badge/Portofolio-3BB580?style=for-the-badge" alt="Portofolio" /></a>
+<a href="mailto:madewati057@gmail.com"><img src="https://img.shields.io/badge/Email-1C1814?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/D4_TRPL-Polinela-0EA5E9?style=flat" />
-<img src="https://img.shields.io/badge/IPK-3.90-22C55E?style=flat" />
+<img src="https://img.shields.io/badge/D4_TRPL-Polinela-2D55C8?style=flat" />
+<img src="https://img.shields.io/badge/IPK-3.90-3BB580?style=flat" />
 <img src="https://img.shields.io/badge/Lampung-Indonesia-475569?style=flat" />
 
 </div>
 
 <br/>
 
-## ⚡ Status Saat Ini
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-status.svg" width="100%" alt="Status saat ini" />
 
-> 🎨 **Magang** desainer grafis di Kehumasan Polinela
-> 🧩 **Memimpin** divisi Creative Flyer di Polinela Creative
-> 🤝 **Sekretaris** Divisi Kemitraan dan Kerjasama GenBI Komisariat Polinela
+> 🎨 **Magang** desainer grafis di Kehumasan Polinela<br/>
+> 🧩 **Memimpin** divisi Creative Flyer di Polinela Creative<br/>
+> 🤝 **Sekretaris** Divisi Kemitraan dan Kerja Sama GenBI Komisariat Polinela<br/>
 > 🎓 **Kuliah** D4 Teknologi Rekayasa Perangkat Lunak, penerima Beasiswa Bank Indonesia 2026
 
 <br/>
 
-## 🧬 Cara Saya Bekerja
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-cara.svg" width="100%" alt="Cara saya bekerja" />
 
 Saya tidak mau berhenti di satu sisi. Antarmuka saya rancang sendiri di Figma, saya kodekan ke front-end, sistem di belakangnya saya bangun (PHP, MySQL, atau ESP32 dengan sensor), lalu hasil kegiatannya saya dokumentasikan dan siarkan langsung. Masalah yang saya sasar selalu nyata: pertanian, UMKM, dan kemanusiaan.
 
 <br/>
 
-## 🗂️ Proyek
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-proyek.svg" width="100%" alt="Proyek" />
 
-<details open>
+<p align="center">
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-donetra.svg" width="49%" alt="Donetra" />
+<a href="https://getstockwise.my.id"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-stockwise.svg" width="49%" alt="StockWise" /></a>
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-hompimpa.svg" width="49%" alt="Hompimpa" />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-ecassava.svg" width="49%" alt="E-CASSAVA" />
+</p>
+
+<details>
 <summary><b>🌾 IoT dan Perangkat Keras</b></summary>
 <br/>
 
@@ -69,21 +77,21 @@ Saya tidak mau berhenti di satu sisi. Antarmuka saya rancang sendiri di Figma, s
 
 <br/>
 
-## 🏆 Pencapaian
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-capai.svg" width="100%" alt="Pencapaian" />
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🥇_Juara_1-IoT_International_Innovation_4_Force-F59E0B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🥇_Juara_1-UI%2FUX_Poin_Project_3.0-F59E0B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🥇_Juara_1-Poster_Polinela_Tourism_Fest_2025-F59E0B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎖️_Mahasiswa_Berprestasi-2025_%26_2026-0EA5E9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎓_Beasiswa-Bank_Indonesia_2026-22C55E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🥇_Juara_1-IoT_International_Innovation_4_Force-F1C443?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🥇_Juara_1-UI%2FUX_Poin_Project_3.0-F1C443?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🥇_Juara_1-Poster_Polinela_Tourism_Fest_2025-F1C443?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🎖️_Mahasiswa_Berprestasi-2025_%26_2026-2D55C8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🎓_Beasiswa-Bank_Indonesia_2026-3BB580?style=for-the-badge" />
 
 </div>
 
 <br/>
 
-## 🎬 Di Balik Layar dan Organisasi
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-balik.svg" width="100%" alt="Di balik layar dan organisasi" />
 
 <details>
 <summary><b>Kepemimpinan dan kemitraan</b></summary>
@@ -91,7 +99,7 @@ Saya tidak mau berhenti di satu sisi. Antarmuka saya rancang sendiri di Figma, s
 
 - **Ketua Divisi Komunikasi dan Informasi ASTECH Polinela** (Mar 2025 – Jan 2026): strategi komunikasi visual dan identitas media sosial.
 - **Ketua Divisi Creative Flyer, Polinela Creative** (Jan 2025 – sekarang).
-- **Sekretaris Divisi Kemitraan dan Kerjasama, GenBI Komisariat Polinela** (Okt 2026 – sekarang).
+- **Sekretaris Divisi Kemitraan dan Kerja Sama, GenBI Komisariat Polinela** (Okt 2026 – sekarang).
 
 </details>
 
@@ -117,11 +125,11 @@ Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampa
 
 <br/>
 
-## 🧰 Toolbox
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-alat.svg" width="100%" alt="Toolbox" />
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=figma,ps,lr,html,css,js,py,php,mysql,firebase,arduino,vscode&perline=12&theme=dark" />
+<img src="https://skillicons.dev/icons?i=figma,ps,lr,html,css,js,py,php,mysql,firebase,arduino,vscode&perline=12&theme=light" />
 
 <br/><br/>
 
@@ -136,12 +144,12 @@ Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampa
 
 <br/>
 
-## 📈 Dalam Angka
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-angka.svg" width="100%" alt="Dalam angka" />
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Proyek-12-0EA5E9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Juara_1-3-F59E0B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Proyek-12-2D55C8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Juara_1-3-F1C443?style=for-the-badge" />
 
 <br/><br/>
 
@@ -149,9 +157,9 @@ Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampa
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/_nmdeee"><img src="https://img.shields.io/badge/Instagram-E1306C?style=flat-square&logo=instagram&logoColor=white" /></a>
-<a href="mailto:madewati057@gmail.com"><img src="https://img.shields.io/badge/Email-0B3C7D?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://img.shields.io/badge/LinkedIn-2D55C8?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/_nmdeee"><img src="https://img.shields.io/badge/Instagram-F2528B?style=flat-square&logo=instagram&logoColor=white" /></a>
+<a href="mailto:madewati057@gmail.com"><img src="https://img.shields.io/badge/Email-1C1814?style=flat-square&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
