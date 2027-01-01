@@ -6,10 +6,16 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://img.shields.io/badge/LinkedIn-2D55C8?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/_nmdeee"><img src="https://img.shields.io/badge/Instagram-F2528B?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://madebymade.my.id"><img src="https://img.shields.io/badge/Portofolio-3BB580?style=for-the-badge" alt="Portofolio" /></a>
-<a href="mailto:madewati057@gmail.com"><img src="https://img.shields.io/badge/Email-1C1814?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</div>
+
+<p align="center">
+<a href="https://madebymade.my.id"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-porto.svg" width="24%" alt="Portofolio" /></a>
+<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/_nmdeee"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-ig.svg" width="24%" alt="Instagram" /></a>
+<a href="mailto:madewati057@gmail.com"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-email.svg" width="24%" alt="Email" /></a>
+</p>
+
+<div align="center">
 
 <br/>
 
@@ -32,9 +38,12 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-cara.svg" width="100%" alt="Cara saya bekerja" />
 
-Saya tidak mau berhenti di satu sisi. Antarmuka saya rancang sendiri di Figma, saya kodekan ke front-end, sistem di belakangnya saya bangun (PHP, MySQL, atau ESP32 dengan sensor), lalu hasil kegiatannya saya dokumentasikan dan siarkan langsung. Masalah yang saya sasar selalu nyata: pertanian, UMKM, dan kemanusiaan.
-
-<br/>
+<p align="center">
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-1.svg" width="49%" alt="Merancang: Antarmuka saya rancang sendiri di Figma." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-2.svg" width="49%" alt="Mengodekan: Desain saya ubah menjadi front-end." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-3.svg" width="49%" alt="Membangun: Sistem di belakangnya dengan PHP, MySQL, atau ESP32." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-4.svg" width="49%" alt="Menyiarkan: Kegiatannya saya dokumentasikan dan siarkan langsung." />
+</p>
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-proyek.svg" width="100%" alt="Proyek" />
 
@@ -45,37 +54,13 @@ Saya tidak mau berhenti di satu sisi. Antarmuka saya rancang sendiri di Figma, s
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-ecassava.svg" width="49%" alt="E-CASSAVA" />
 </p>
 
-<details>
-<summary><b>🌾 IoT dan Perangkat Keras</b></summary>
-<br/>
-
-- **E-CASSAVA**: perangkat keras dan lunak berbasis ESP32 dengan sensor gas MQ-2, MQ-3, dan MQ-135 untuk mendeteksi kerusakan singkong pascapanen secara non-destruktif, ditambah website pemantau hasil sensor.
-- **Smart Glove Translator** (PKM-KI): penerjemah bahasa isyarat dua arah dengan sensor gerak, ESP32, dan aplikasi mobile berfitur speech-to-text, AI, dan SOS.
-- **IoT Kandangku**: pemantau suhu, kelembapan, dan kadar gas pada kandang.
-
-</details>
-
-<details>
-<summary><b>📱 Web dan Mobile</b></summary>
-<br/>
-
-- **Hompimpa**: aplikasi mobile untuk mencari dan mengikuti kegiatan komunitas lokal. UI/UX saya rancang sekaligus saya implementasikan ke front-end.
-- **Donetra** (FIT Competition 2026, Track V): platform web verifikasi relawan dan pelacakan donasi untuk logistik kemanusiaan yang transparan.
-- **StockWise**: website responsif untuk stok dan akuntansi digital UMKM, dengan Smart Restock dan peringatan dini dead stock.
-- **Website Absensi PKKMB 2026**: sistem absensi peserta PKKMB Polinela.
-- **UI/UX**: Agriwave, Mindora, SangSmart, Kandangku.
-
-</details>
-
-<details>
-<summary><b>🧠 AI</b></summary>
-<br/>
-
-- **VisionAies** (PKM-KC): aplikasi deteksi penyakit mata dengan deep learning (TensorFlow) dan Case Based Reasoning.
-
-</details>
-
-<br/>
+<p align="center">
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-smartglove.svg" width="49%" alt="Smart Glove Translator: Penerjemah bahasa isyarat dua arah dengan ESP32, speech-to-text, AI, dan SOS." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-kandangku.svg" width="49%" alt="IoT Kandangku: Pemantau suhu, kelembapan, dan kadar gas pada kandang." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-absensi.svg" width="49%" alt="Absensi PKKMB 2026: Website absensi peserta PKKMB Polinela." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-visionaies.svg" width="49%" alt="VisionAies: Deteksi penyakit mata dengan TensorFlow dan Case Based Reasoning." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/p-uiux.svg" width="49%" alt="Desain UI/UX: Agriwave, Mindora, SangSmart, dan Kandangku." />
+</p>
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-capai.svg" width="100%" alt="Pencapaian" />
 
@@ -93,37 +78,11 @@ Saya tidak mau berhenti di satu sisi. Antarmuka saya rancang sendiri di Figma, s
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-balik.svg" width="100%" alt="Di balik layar dan organisasi" />
 
-<details>
-<summary><b>Kepemimpinan dan kemitraan</b></summary>
-<br/>
-
-- **Ketua Divisi Komunikasi dan Informasi ASTECH Polinela** (Mar 2025 – Jan 2026): strategi komunikasi visual dan identitas media sosial.
-- **Ketua Divisi Creative Flyer, Polinela Creative** (Jan 2025 – sekarang).
-- **Sekretaris Divisi Kemitraan dan Kerja Sama, GenBI Komisariat Polinela** (Okt 2026 – sekarang).
-
-</details>
-
-<details>
-<summary><b>Operator media dan live streaming</b></summary>
-<br/>
-
-Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampanye Kampus Inklusif · BizConnect EU-ASEAN SCOPE-HE · AITeC VIII · Lentera x Literasi Lingkungan
-
-**Perangkat:** OBS Studio · vMix · Resolume
-
-</details>
-
-<details>
-<summary><b>Relawan</b></summary>
-<br/>
-
-- Pendampingan UMKM dan pariwisata Desa Kelawi bersama Bank Indonesia
-- Dokumentasi riset Smart Precision Farming untuk ketahanan pangan Lampung
-- Pendampingan pangan fungsional KWT Sedap Malam
-
-</details>
-
-<br/>
+<p align="center">
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/b-pimpin.svg" width="49%" alt="Kepemimpinan: Ketua Divisi di ASTECH dan Polinela Creative, serta Sekretaris Divisi di GenBI." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/b-siaran.svg" width="49%" alt="Operator Media: Live streaming dan kamera di PKKMB, SIPTEKTERA, AITeC VIII, BizConnect, dan lainnya." />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/b-relawan.svg" width="49%" alt="Relawan: UMKM Desa Kelawi, riset Smart Precision Farming, dan KWT Sedap Malam." />
+</p>
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-alat.svg" width="100%" alt="Toolbox" />
 
@@ -157,9 +116,16 @@ Dies Natalis ke-42 Polinela · PKKMB 2026 · SIPTEKTERA · SCC Nasional · Kampa
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://img.shields.io/badge/LinkedIn-2D55C8?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/_nmdeee"><img src="https://img.shields.io/badge/Instagram-F2528B?style=flat-square&logo=instagram&logoColor=white" /></a>
-<a href="mailto:madewati057@gmail.com"><img src="https://img.shields.io/badge/Email-1C1814?style=flat-square&logo=gmail&logoColor=white" /></a>
+</div>
+
+<p align="center">
+<a href="https://madebymade.my.id"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-porto.svg" width="24%" alt="Portofolio" /></a>
+<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/_nmdeee"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-ig.svg" width="24%" alt="Instagram" /></a>
+<a href="mailto:madewati057@gmail.com"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-email.svg" width="24%" alt="Email" /></a>
+</p>
+
+<div align="center">
 
 <br/><br/>
 
