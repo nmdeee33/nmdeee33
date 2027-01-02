@@ -38,12 +38,7 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-cara.svg" width="100%" alt="Cara saya bekerja" />
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-1.svg" width="49%" alt="Merancang: Antarmuka saya rancang sendiri di Figma." />
-<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-2.svg" width="49%" alt="Mengodekan: Desain saya ubah menjadi front-end." />
-<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-3.svg" width="49%" alt="Membangun: Sistem di belakangnya dengan PHP, MySQL, atau ESP32." />
-<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/w-4.svg" width="49%" alt="Menyiarkan: Kegiatannya saya dokumentasikan dan siarkan langsung." />
-</p>
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/cara.svg" width="100%" alt="Cara kerja: merancang, mengodekan, membangun, menyiarkan" />
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-proyek.svg" width="100%" alt="Proyek" />
 
@@ -78,11 +73,7 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-balik.svg" width="100%" alt="Di balik layar dan organisasi" />
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/b-pimpin.svg" width="49%" alt="Kepemimpinan: Ketua Divisi di ASTECH dan Polinela Creative, serta Sekretaris Divisi di GenBI." />
-<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/b-siaran.svg" width="49%" alt="Operator Media: Live streaming dan kamera di PKKMB, SIPTEKTERA, AITeC VIII, BizConnect, dan lainnya." />
-<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/b-relawan.svg" width="49%" alt="Relawan: UMKM Desa Kelawi, riset Smart Precision Farming, dan KWT Sedap Malam." />
-</p>
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/balik.svg" width="100%" alt="Memimpin organisasi, operator media, dan relawan" />
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-alat.svg" width="100%" alt="Toolbox" />
 
@@ -107,8 +98,9 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Proyek-12-2D55C8?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Juara_1-3-F1C443?style=for-the-badge" />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/recap.svg" width="100%" alt="Recap: 12 proyek, 3 juara 1, 9 kepanitiaan 2026, IPK 3.90" />
+
+<img src="https://streak-stats.demolab.com?user=nmdeee33&hide_border=true&background=FBF8F0&ring=F2528B&fire=F2528B&currStreakNum=1C1814&sideNums=2D55C8&currStreakLabel=2D55C8&sideLabels=1C1814&dates=475569&locale=id" width="70%" alt="Statistik kontribusi GitHub" />
 
 <br/><br/>
 
