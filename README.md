@@ -2,22 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/banner.svg" width="100%" alt="Ni Made Sulistyawati" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Gochi+Hand&size=26&duration=3200&pause=1000&color=2D55C8&center=true&vCenter=true&width=760&height=40&lines=merancang+antarmuka+yang+nyaman+dipakai;membangun+sistem+dari+front-end+sampai+ESP32;menyiarkan+acara+dari+balik+kamera+utama;belajar+terus+di+Politeknik+Negeri+Lampung" />
+<img src="https://readme-typing-svg.demolab.com?font=Gochi+Hand&size=26&duration=3200&pause=1000&color=2D55C8&center=true&vCenter=true&width=760&height=40&lines=front-end+developer+yang+juga+merancang+UI%2FUX;merancang+antarmuka+yang+nyaman+dipakai;membangun+sistem+dari+front-end+sampai+ESP32;menyiarkan+acara+dari+balik+kamera+utama;belajar+terus+di+Politeknik+Negeri+Lampung" />
 
 <br/>
 
 </div>
 
-<p align="center">
-<a href="https://madebymade.my.id"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-porto.svg" width="24%" alt="Portofolio" /></a>
-<a href="https://www.linkedin.com/in/ni-made-sulistyawati-9aa040259"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-linkedin.svg" width="24%" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/_nmdeee"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-ig.svg" width="24%" alt="Instagram" /></a>
-<a href="mailto:madewati057@gmail.com"><img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/c-email.svg" width="24%" alt="Email" /></a>
-</p>
+
 
 <div align="center">
-
-<br/>
 
 <img src="https://img.shields.io/badge/D4_TRPL-Polinela-2D55C8?style=flat" />
 <img src="https://img.shields.io/badge/IPK-3.90-3BB580?style=flat" />
@@ -29,6 +22,7 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-status.svg" width="100%" alt="Status saat ini" />
 
+> 💻 **Front-end developer** di proyek StockWise dan Hompimpa<br/>
 > 🎨 **Magang** desainer grafis di Kehumasan Polinela<br/>
 > 🧩 **Memimpin** divisi Creative Flyer di Polinela Creative<br/>
 > 🤝 **Sekretaris** Divisi Kemitraan dan Kerja Sama GenBI Komisariat Polinela<br/>
@@ -59,15 +53,7 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/h-capai.svg" width="100%" alt="Pencapaian" />
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/🥇_Juara_1-IoT_International_Innovation_4_Force-F1C443?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🥇_Juara_1-UI%2FUX_Poin_Project_3.0-F1C443?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🥇_Juara_1-Poster_Polinela_Tourism_Fest_2025-F1C443?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎖️_Mahasiswa_Berprestasi-2025_%26_2026-2D55C8?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎓_Beasiswa-Bank_Indonesia_2026-3BB580?style=for-the-badge" />
-
-</div>
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/medali.svg" width="100%" alt="Juara 1 IoT International Innovation 4 Force, Juara 1 Desain UI/UX Poin Project 3.0, Juara 1 Poster Polinela Tourism Fest 2025, Mahasiswa Berprestasi 2025 dan 2026, Beasiswa Bank Indonesia 2026" />
 
 <br/>
 
@@ -100,7 +86,7 @@
 
 <img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/recap.svg" width="100%" alt="Recap: 12 proyek, 3 juara 1, 9 kepanitiaan 2026, IPK 3.90" />
 
-<img src="https://streak-stats.demolab.com?user=nmdeee33&hide_border=true&background=FBF8F0&ring=F2528B&fire=F2528B&currStreakNum=1C1814&sideNums=2D55C8&currStreakLabel=2D55C8&sideLabels=1C1814&dates=475569&locale=id" width="70%" alt="Statistik kontribusi GitHub" />
+<img src="https://raw.githubusercontent.com/nmdeee33/nmdeee33/main/assets/bahasa.svg" width="100%" alt="Front-end: HTML, CSS, JavaScript. Back-end dan IoT: PHP, MySQL, Python, Arduino" />
 
 <br/><br/>
 
